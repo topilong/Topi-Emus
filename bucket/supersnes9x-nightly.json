@@ -1,5 +1,5 @@
 {
-    "version": "2026.11.19.1153",
+    "version": "2026.11.23.1255",
     "description": "SuperSnes9x - Snes9x fork with Kaillera netplay, RetroAchievements and more (nightly builds)",
     "homepage": "https://github.com/shanytc/snes9x",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://github.com/shanytc/snes9x/blob/master/LICENSE"
     },
     "url": "https://github.com/shanytc/snes9x/releases/download/nightly/super-snes9x-nightly-win32-x64.zip",
-    "hash": "60b9abce57ca5ab24da14e1fc7dc7d2a45e7ae76a30d418410cd00cd5ed8fc09",
+    "hash": "ae223f42c79c7dc295bf1bdfc717c84ee067eebdfe373c284b49ee589f8042f7",
     "pre_install": "if (!(Test-Path \"$persist_dir\\super-snes9x.conf\")) { New-Item -ItemType File \"$dir\\super-snes9x.conf\" | Out-Null }",
     "shortcuts": [
         [
