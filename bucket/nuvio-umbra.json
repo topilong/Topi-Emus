@@ -1,10 +1,10 @@
 {
-    "version": "1.17.0",
+    "version": "1.17.1",
     "description": "Nuvio HTPC - Windows media client with TV mode, adaptive hero and keyboard controls (UmbraProjects fork of Nuvio Desktop)",
     "homepage": "https://github.com/UmbraProjects/NuvioDesktop",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/UmbraProjects/NuvioDesktop/releases/download/v1.17.0/Nuvio.zip",
-    "hash": "04cd691253f22185c2e2cb5f50b485346365bead084473bbcf7fd0028cd713e5",
+    "url": "https://github.com/UmbraProjects/NuvioDesktop/releases/download/v1.17.1/Nuvio.zip",
+    "hash": "974de06d4c80a8311caea1ccd627d3818c79bcb97b1c017c72ced922bb1524e4",
     "extract_dir": "Nuvio",
     "shortcuts": [
         [
