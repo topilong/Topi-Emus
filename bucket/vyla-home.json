@@ -1,13 +1,13 @@
 {
-    "version": "1.1.69",
+    "version": "1.1.70",
     "description": "Vyla Home - desktop companion app for the Vyla media ecosystem (Tauri)",
     "homepage": "https://gitlab.com/vyla-entertainment/home",
     "license": {
         "identifier": "VHAL-1.0",
         "url": "https://gitlab.com/vyla-entertainment/home/-/blob/main/LICENSE"
     },
-    "url": "https://gitlab.com/api/v4/projects/vyla-entertainment%2Fhome/packages/generic/vyla-home/v1.1.69/Vyla-Home_1.1.69_x64-setup-1796175611744.exe#/setup.exe",
-    "hash": "ad21ccccd02b6581f107e7aa393fecbde9e7a69ac8eedba759dcee3206fe37ea",
+    "url": "https://gitlab.com/api/v4/projects/vyla-entertainment%2Fhome/packages/generic/vyla-home/v1.1.70/Vyla-Home_1.1.70_x64-setup-1796273425825.exe#/setup.exe",
+    "hash": "91c56ad3107f99e7522a80d390b43f16a5a2222f0d5bc5655bdfe9e96d22c71b",
     "installer": {
         "file": "setup.exe",
         "args": [
