@@ -1,10 +1,10 @@
 {
-    "version": "0.9.1-3",
+    "version": "0.9.1-5",
     "description": "RMG - Rosalie's Mupen GUI, Nintendo 64 emulator (master branch builds)",
     "homepage": "https://github.com/Rosalie241/RMG",
     "license": "GPL-3.0-only",
-    "url": "https://nightly.link/Rosalie241/RMG/workflows/build/master/RMG-Portable-Windows64-v0.9.1-3-g5eb211d9.zip",
-    "hash": "7b15d17c7dd674b0954258bb32b1dc390050a651c366cae93e3a8cadf809dc75",
+    "url": "https://nightly.link/Rosalie241/RMG/workflows/build/master/RMG-Portable-Windows64-v0.9.1-5-ge2bbb664.zip",
+    "hash": "4dc8c6f211d691e323806affb469ca40cde92aa4610a7928044a46aca039b1b8",
     "bin": "RMG.exe",
     "shortcuts": [
         [
