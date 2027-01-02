@@ -1,15 +1,15 @@
 {
-    "version": "0.29.0",
+    "version": "0.30.0",
     "description": "rom-converto - convert and compress console game ROMs and disc images (CLI and GUI)",
     "homepage": "https://github.com/DevYukine/rom-converto",
     "license": "MIT",
     "url": [
-        "https://github.com/DevYukine/rom-converto/releases/download/v0.29.0/rom-converto-cli-windows-x64.exe#/rom-converto.exe",
-        "https://github.com/DevYukine/rom-converto/releases/download/v0.29.0/rom-converto-gui-windows-x64.exe#/rom-converto-gui.exe"
+        "https://github.com/DevYukine/rom-converto/releases/download/v0.30.0/rom-converto-cli-windows-x64.exe#/rom-converto.exe",
+        "https://github.com/DevYukine/rom-converto/releases/download/v0.30.0/rom-converto-gui-windows-x64.exe#/rom-converto-gui.exe"
     ],
     "hash": [
-        "75849ae12bbdf014ad1acb90f417581af474cc9fc6c1244220d43a101097b704",
-        "53ed5be30b8232eafb10d4a78022a48c8dc24550505026343cf08c4f9a027260"
+        "16a71cc8ce736f5e9c71068451e3a6140ea5aa114ade6424a1dd833d2976cdc1",
+        "eb76c6d9c54db2a51df91fc14c5dbbdc40b93b49f5b9ae354c9b07781b0c4e00"
     ],
     "bin": "rom-converto.exe",
     "shortcuts": [
